@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=14f1cfcc54b18f4b560c85511d0223b5976f4fecbed4fe0e510cf78c0c169bdd -->
+<!-- phil-dev source-sha256=7022e8496156b74d22002534d700381dbdbd60328fcbc28577d65a0145ceddf1 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,17 @@
 Tous les changements notables de `tilttek/game-night` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.1-alpha - 2026-12-18
+
+Le contrat d'un port est précisé, le code ne change pas.
+
+### Sécurité
+
+- `Contract\ShelfReader` ne disait pas de qui il peut donner les jeux : un adaptateur qui lisait toutes les étagères
+  laissait les suggestions, qui nomment qui peut apporter chaque jeu, révéler une collection privée. Le port précise
+  désormais qu'il ne donne que les jeux des étagères que leur membre montre aux autres membres ;
+  `GameShelves::bringable()` de `tilttek/game-shelf` 0.2 ne lit que celles-là (audit T-74).
 
 ## 0.1.0-alpha - 2026-11-27
 
