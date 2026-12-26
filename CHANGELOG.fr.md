@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=7022e8496156b74d22002534d700381dbdbd60328fcbc28577d65a0145ceddf1 -->
+<!-- phil-dev source-sha256=96716487583ded550d250f36c019866c3eccf402f707d0b7ea6243294454075e -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,18 @@
 Tous les changements notables de `tilttek/game-night` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.1.2-alpha - 2026-12-26
+
+### Sécurité
+
+- Exige `tilttek/game-catalog` 0.1.1-alpha, sa dernière version de sécurité ; les versions antérieures ne sont plus
+  acceptées.
+
+### Corrigé
+
+- `GameNights` annonce à l'observateur chaque fait d'un changement, même quand il échoue sur l'un, puis lève sa première
+  exception : les membres suivants qui obtenaient une place la détenaient sans en être informés.
 
 ## 0.1.1-alpha - 2026-12-18
 
