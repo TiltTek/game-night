@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=c923927feb3f2e8f6d53c130bb574761d4edb1d743dafdb0c0890100713783d5 -->
+<!-- phil-dev source-sha256=bb056092410eee4cb9905ae62ef9d96c975c9ff40775bbcd34ecb3e252f1fe52 -->
 # Journal des modifications
 
 [English](CHANGELOG.md)
@@ -6,6 +6,15 @@
 Tous les changements notables de `tilttek/game-night` seront consignés dans ce fichier.
 
 Les mises à jour devraient suivre les principes de [Keep a CHANGELOG](https://keepachangelog.com/).
+
+## 0.3.0-alpha - 2027-01-01
+
+### Ajouté
+
+- `GameChooser::suggestInTime()` donne, dans un `TimedSuggestions`, les jeux qui finissent dans les minutes disponibles
+  et, à part, ceux dont le catalogue ne connaît pas la durée, pour une soirée dont la fin ne bouge pas.
+- `GameNight::minutesLeft()`, les minutes entières avant la fin, et l'argument `$minutes` de `Criteria::forNight()` et
+  `forTable()`, qui remplace les minutes de toute la soirée.
 
 ## 0.2.0-alpha - 2026-12-29
 
